@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook Clone</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Barra superior -->
+  <header class="topbar">
+    <h1>Facebook Clone</h1>
+    <button id="toggle-menu">☰ Menu</button>
+  </header>
+
+  <!-- Container geral -->
+  <div class="container">
+    <!-- Menu lateral -->
+    <aside id="menu-lateral" class="menu">
+      <ul>
+        <li><a href="#">Perfil</a></li>
+        <li><a href="#">Amigos</a></li>
+        <li><a href="#">Grupos</a></li>
+        <li><a href="#">Configurações</a></li>
+      </ul>
+    </aside>
+
+    <div class="novo-post">
+  <input id="novo-post-texto" placeholder="No que você está pensando?">
+  <button id="btn-publicar">Publicar</button>
+</div>
+
+
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo">
+      <!-- Stories -->
+      <section id="stories" class="stories"></section>
+
+      <!-- Feed -->
+      <section id="feed" class="feed"></section>
+    </main>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
